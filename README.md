@@ -8,7 +8,7 @@ I'm a security analyst based in Manchester, UK, working toward a Tier 1 SOC role
 
 Most of what's here is documentation rather than code. I investigate things in live cloud environments and write up how I did it, including the parts that went wrong. I hold an MSc in Cybersecurity Management, Security+ and Network+, and two years of IT support experience before this.
 
-Currently working through a 10-week cloud security track. Six investigations published so far, with log analysis up next.
+Currently working through a 10-week cloud security track. Seven investigations published so far, with SIEM operations up next.
 
 ---
 
@@ -25,6 +25,7 @@ Documented investigations in a live multi-user Azure tenant. Each one covers met
 | 4 | [Reviewing a Friday Deploy Against a Production Baseline](https://github.com/Fynnesse/security-portfolio/blob/main/04-Spin-Up-and-Lock-Down.md) | Pre-production review, public storage exposure, NSG rules, managed identity |
 | 5 | [Tracing Private Storage Traffic Past a Forced Tunnel](https://github.com/Fynnesse/security-portfolio/blob/main/05-Network-the-Operative.md) | Private endpoints, private DNS, NSG and route table precedence |
 | 6 | [Following a Secret to Its Data, and the Copy Nobody Locked](https://github.com/Fynnesse/security-portfolio/blob/main/06-Bucket-Looting.md) | Storage exposure, Key Vault secret retrieval, anonymous blob access |
+| 7 | [Sixty Guesses, One Success, and Why Nobody Was Paged](https://github.com/Fynnesse/security-portfolio/blob/main/07-Find-the-Anomaly.md) | KQL threat hunting, Log Analytics, alert threshold audit, diagnostic settings |
 
 ## Lab Builds
 
@@ -43,7 +44,7 @@ Nothing listed here that isn't behind a project above.
 |---|---|
 | **Cloud & identity** | Azure · Entra ID · Conditional Access · Azure Policy · Microsoft Graph · RBAC · Active Directory · Key Vault · Resource Graph |
 | **Networking** | VNet · NSG · Route tables · Private Link · Private DNS |
-| **Detection & response** | Splunk · Wazuh · TheHive · Shuffle · Sysmon · VirusTotal |
+| **Detection & response** | Log Analytics · Azure Monitor · Splunk · Wazuh · TheHive · Shuffle · Sysmon · VirusTotal |
 | **Analysis & forensics** | REMnux · Wireshark · KQL · PowerShell |
 | **Frameworks** | MITRE ATT&CK |
 
