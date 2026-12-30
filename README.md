@@ -8,7 +8,7 @@ I'm a security analyst based in Manchester, UK, working toward a Tier 1 SOC role
 
 Most of what's here is documentation rather than code. I investigate things in live cloud environments and write up how I did it, including the parts that went wrong. I hold an MSc in Cybersecurity Management, Security+ and Network+, and two years of IT support experience before this.
 
-Currently working through a 10-week cloud security track. Eight investigations published so far, with cloud security posture up next.
+Currently working through a 10-week cloud security track. Nine investigations published so far, with the capstone breach investigation up next.
 
 ---
 
@@ -27,6 +27,7 @@ Documented investigations in a live multi-user Azure tenant. Each one covers met
 | 6 | [Following a Secret to Its Data, and the Copy Nobody Locked](https://github.com/Fynnesse/security-portfolio/blob/main/06-Bucket-Looting.md) | Storage exposure, Key Vault secret retrieval, anonymous blob access |
 | 7 | [Sixty Guesses, One Success, and Why Nobody Was Paged](https://github.com/Fynnesse/security-portfolio/blob/main/07-Find-the-Anomaly.md) | KQL threat hunting, Log Analytics, alert threshold audit, diagnostic settings |
 | 8 | [A Stolen Login, a Quiet Beacon, and the Hunt That Found the Real Scope](https://github.com/Fynnesse/security-portfolio/blob/main/08-Hunt-the-Threat.md) | Microsoft Sentinel, incident triage, ASIM, threat hunting, detection engineering |
+| 9 | [A Warning Signed Away, and the Malware That Came Through the Gap](https://github.com/Fynnesse/security-portfolio/blob/main/09-Score-the-Tenant.md) | Defender for Cloud, CSPM vs CWPP, exemption governance, post-incident review |
 
 ## Lab Builds
 
@@ -45,7 +46,7 @@ Nothing listed here that isn't behind a project above.
 |---|---|
 | **Cloud & identity** | Azure · Entra ID · Conditional Access · Azure Policy · Microsoft Graph · RBAC · Active Directory · Key Vault · Resource Graph |
 | **Networking** | VNet · NSG · Route tables · Private Link · Private DNS |
-| **Detection & response** | Microsoft Sentinel · Microsoft Defender XDR · Log Analytics · Azure Monitor · Splunk · Wazuh · TheHive · Shuffle · Sysmon · VirusTotal |
+| **Detection & response** | Microsoft Sentinel · Microsoft Defender XDR · Microsoft Defender for Cloud · Defender for Storage · Log Analytics · Azure Monitor · Splunk · Wazuh · TheHive · Shuffle · Sysmon · VirusTotal |
 | **Analysis & forensics** | REMnux · Wireshark · KQL · PowerShell |
 | **Frameworks** | MITRE ATT&CK |
 
